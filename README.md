@@ -31,18 +31,18 @@ How to use "Attached Bundles" module
 
 Log in to your admin panel and choose PRODUCTS->CATALOG, choose a product you want and press "edit" button on the right hand, then go to the "Attached Bundles" section.
 
-![img_2.png](img_2.png)
+![img_2.png](screenshots/img_2.png)
 
 After this you will see a button "Add attached bundles". If you press this button you will see all bundles which include your simple or configurable product.
 
-![img_3.png](img_3.png)
+![img_3.png](screenshots/img_3.png)
 
 You can choose bundle products which you want to show on product page and press "Add selected products" button.
 
-![img_4.png](img_4.png)
+![img_4.png](screenshots/img_4.png)
 
 You can sort bundle products by position.
-![img_5.png](img_5.png)
+![img_5.png](screenshots/img_5.png)
 
 Bundle Product which is at first place will have the highest priority.
 
